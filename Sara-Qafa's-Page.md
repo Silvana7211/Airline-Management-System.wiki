@@ -13,3 +13,7 @@
 # Week 4
 * I took part in the decision whether our project would be a reservation system or an airline management system.
 * I gave my suggestions about the database part built by Levina.
+# Week 5
+* I accepted the invitation of Silvana of the project in github in order to upload my wiki.
+* I made a prototype suggested by the team leader of our project and then start writing the code.
+* I gave ideas about what the functionalities of the users of the platform would be.
