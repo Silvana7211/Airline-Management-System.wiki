@@ -8,11 +8,26 @@
 ## **Week 2**
 * I prepared a list of some topics to decide on 
 * Suggested java as the main programming language
-* I was given the task of researching on airline reservation and management system
+* I was given the task of researching on airline reservation and management systems
 * Revised some Python concepts since it was the main programming language decided to work with
+
 
 ## **Week 3**
 * Did some practices with Python and django rest framework
 * Continued with the research and organized my ideas to present them to the other group members
 * Discussed with the other group members and corrected what was wrong/extra.
-* Worked on Relational Schema of the database our project is supposed to have
+* I was more enthusiastic on having to work on a management system rather than a reservation system though it was not yet made clear
+* Worked on Entity Relationship Diagram of the database I wanted our project to have so that we had a better perception 
+
+## **Week 4**
+* Finally made up the decision to work on a management system and continued the work with the ER diagram part
+* Discussed the stakeholders with the other group members but still we were not clear enough
+* Kinda finalized the ER diagram with the help of Silvana and created the database using MySQL
+* Prepared the weekly group report of this week.
+* Worked on the Requirement Specifications of our project
+
+## **Week 5**
+* As being responsible of the database part I kept notes of the ideas my group members had
+* Worked on the Requirement Specifications of our project
+* Added all the new extra entities other group members suggested
+* Gave ideas about the user interfaces we are going to create
