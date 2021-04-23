@@ -11,5 +11,5 @@
 * I worked over the requirements specifications in order to define what we are going to include in our project.
 * I did a research about the staff of the airline system in order to have a better idea how to build the database and the web.
 # Week 4
-I took part in the decision whether our project would be a reservation system or an airline management system.
-I gave my suggestions about the database part built by Levina.
+* I took part in the decision whether our project would be a reservation system or an airline management system.
+* I gave my suggestions about the database part built by Levina.
