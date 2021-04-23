@@ -4,6 +4,7 @@
 * We decided to learn and practice Django.
 
 # Week 2
-I started to practice Django that was suggested by the team leader.
+* I started to practice Django that was suggested by the team leader.
 
 # Week 3
+* 
