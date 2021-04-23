@@ -10,3 +10,9 @@
 * Suggested java as the main programming language
 * I was given the task of researching on airline reservation and management system
 * Revised some Python concepts since it was the main programming language decided to work with
+
+## **Week 3**
+* Did some practices with Python and django rest framework
+* Continued with the research and organized my ideas to present them to the other group members
+* Discussed with the other group members and corrected what was wrong/extra.
+* Worked on Relational Schema of the database our project is supposed to have
