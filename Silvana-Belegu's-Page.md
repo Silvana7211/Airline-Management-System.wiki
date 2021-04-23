@@ -1,4 +1,12 @@
+# Week 5
+* I invited  the members of the group to be the collaborators of the project in github in order to upload their wiki-s.
+* I proposed to make a prototype of our project and then start writing the code.
+* I gave ideas about what the functionalities of the users of the platform would be. 
 
+# Week 4
+* I took part in the decision whether our project would be an airline management system or a reservation system.
+* I suggested to define clearly who is going to be the stakeholder of our application
+* I gave my suggestions about the database part built by Levina.
 # Week 3
 * I helped the team members with links to learn better Python and Django Rest Framework that we are going to use. 
 * I worked over the requirements specifications in order to define what we are going to include in our project.
