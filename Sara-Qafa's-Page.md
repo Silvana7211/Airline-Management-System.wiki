@@ -6,3 +6,7 @@
 
 # Week 2
 * I started to use Django that was suggested by the team leader.
+# Week 3
+I saw links to learn better Python and Django Rest Framework that we are going to use.
+I worked over the requirements specifications in order to define what we are going to include in our project.
+I did a research about the staff of the airline system in order to have a better idea how to build the database and the web.
