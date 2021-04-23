@@ -1,1 +1,25 @@
 # Week 1
+As a group we decided to use Slack and Google meetings for our meetings.
+I will do the report for each meeting .
+We discussed about the task each one of us will have in the group.
+Our first idea was to build an application for teenagers to organize their time.
+
+# Week 2
+I started to practise in Django that was suggested by the team leader.
+ 
+
+# Week 3
+As we are going to use Python and Django Rest Framework I saw some links to became better.
+I worked over the requirements specifications in order to define what we are going to include in our project.
+In order to have a better idea about the database and its components I did some researches. 
+
+
+# Week 4
+We discussed again if our project would be a reservation system or an airline management system.
+I suggested some little changes about the database part built by Levina.
+
+
+# Week 5
+I accepted the invitation of Silvana of the project in github in order to upload my wiki.
+I gave ideas about what the functionalities of the users of the platform would be.
+I made a prototype suggested by the team leader of our project and then start writing the code.
