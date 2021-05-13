@@ -23,3 +23,7 @@
 * I accepted the invitation of Silvana of the project in github in order to upload my wiki.
 * I gave ideas about what the functionalities of the users of the platform would be.
 * I made a prototype suggested by the team leader of our project and then start writing the code.
+
+# Week 6
+* I read all the documents and informations that our leader sent in the group chat.
+* I did some other researches for the database managment.
