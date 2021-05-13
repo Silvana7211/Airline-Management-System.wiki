@@ -26,4 +26,4 @@
 
 # Week 6
 * I read all the documents and informations that our leader sent in the group chat.
-* I did some other researches for the database managment.
+* I did the desing of our website using proto.io .
