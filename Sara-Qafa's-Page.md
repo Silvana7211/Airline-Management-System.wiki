@@ -17,3 +17,7 @@
 * I accepted the invitation of Silvana of the project in github in order to upload my wiki.
 * I made a prototype suggested by the team leader of our project and then start writing the code.
 * I gave ideas about what the functionalities of the users of the platform would be.
+# Week 6
+* I did the structure of Airline Management System.
+* I did the prototype of the webpage in proto.io.
+
