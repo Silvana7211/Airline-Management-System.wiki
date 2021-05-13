@@ -20,4 +20,4 @@
 # Week 6
 * I did the structure of Airline Management System.
 * I did the prototype of the webpage in proto.io.
-
+* I read all the documents and researchers that we sent in the group chat.
