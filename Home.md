@@ -1,3 +1,5 @@
+# Week 6
+Midterm Week
 # Week 5
 1. We discussed how to put our wiki in the github for each meeting.
 2. We decided about the time when we are going to work for the prototype of our project. 
