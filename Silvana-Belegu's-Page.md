@@ -1,3 +1,13 @@
+# Week 8
+* I collected the work each one of the members had done with the prototype, I reviewed and made some changes after discussing with the group.
+* I wrote the functional requirements.
+* I discussed with the group what each one of them is going to do with the sketches.
+
+# Week 7
+* I divided the work each of the group members will do
+* I explained to Sara and Silvia how proto.io works and what we are going to do in the prototype
+* I discussed with the group members about the design of the webpage.
+
 # Week 5
 * I invited  the members of the group to be the collaborators of the project in github in order to upload their wiki-s.
 * I proposed to make a prototype of our project and then start writing the code.
