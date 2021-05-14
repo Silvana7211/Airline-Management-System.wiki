@@ -25,5 +25,18 @@
 * I made a prototype suggested by the team leader of our project and then start writing the code.
 
 # Week 6
-* I read all the documents and informations that our leader sent in the group chat.
-* I did the desing of our website using proto.io .
+* Midterm Week
+
+# Week 7
+* As we discussed about the functional requirements of the document I was assigned to finish that document with all the details that needed to be implemented.
+* I had to finish the Stweardesses home page. 
+* I have to do the desing of our website using proto.io .
+
+
+
+
+
+
+
+
+
