@@ -1,3 +1,10 @@
+# Week 8
+1. We discussed about re-organization of the functional requirements of the document and details to be implemented. All functional requirements discussed up until now belonged to the Flight Dispatch.
+2.Sara,Silvja and Xhesild discussed the extra Organizational & External Requirements.
+3.Silvana,Levina were assigned the rest of the Behavioral diagrams and database.
+# Week 7
+1. We discussed the functional requirements of the document and the details to be implemented. Sara,Silvja,Xhesild were chosen to finish the document. Sara will finish the Flight Dispatch, while Silvja will finish Stweardesses & Xhesild will finish the pilot.
+2.We discussed the main use cases (extended) that should be elaborated on the project, based on all user scenarios we had previously come up with. Levina and Silvana wrote them and then created diagrams.
 # Week 6
 Midterm Week
 # Week 5
