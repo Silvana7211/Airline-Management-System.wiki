@@ -23,3 +23,6 @@ Midterm Week
 * I did the structure of Airline Management System.
 * I did the prototype of the webpage in proto.io.
 * I read all the documents and researchers that we sent in the group chat.
+# Week 8
+* I did all the functional requirements that I had to do with a deadline.
+* I am doing the Flight Dispatch part and the functions and I will update my work to the team leader.
