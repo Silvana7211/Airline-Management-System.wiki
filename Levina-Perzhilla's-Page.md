@@ -38,5 +38,5 @@
 ## **Week 7**
 * The topic is complicated so I had to study about it more
 * Received some useful information from the group leader and kept notes for the main departments
-* I was assigned to work with the some scenarios after discussing the overall idea for each entity
+* I was assigned to work with some scenarios after discussing the overall idea for each entity
 * Shared my ideas with others that were going to sketch
