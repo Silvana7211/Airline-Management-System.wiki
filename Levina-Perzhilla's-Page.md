@@ -31,3 +31,12 @@
 * Worked on the Requirement Specifications of our project
 * Added all the new extra entities other group members suggested
 * Gave ideas about the user interfaces we are going to create
+
+## **Week 6**
+* Did nothing because of exams week
+
+## **Week 7**
+* The topic is complicated so I had to study about it more
+* Received some useful information from the group leader and kept notes for the main departments
+* I was assigned to work with the some scenarios after discussing the overall idea for each entity
+* Shared my ideas with others that were going to sketch
