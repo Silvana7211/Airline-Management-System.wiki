@@ -43,3 +43,4 @@
 
 ## **Week 8**
 * Worked with scenarios after reviewing the sketches my teammates had designed
+* At the same time I tried to retrieve the use cases after each scenario I created
