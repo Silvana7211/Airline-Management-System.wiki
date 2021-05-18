@@ -40,3 +40,6 @@
 * Received some useful information from the group leader and kept notes for the main departments
 * I was assigned to work with some scenarios after discussing the overall idea for each entity
 * Shared my ideas with others that were going to sketch
+
+## **Week 8**
+* Worked with scenarios after reviewing the sketches my teammates had designed
