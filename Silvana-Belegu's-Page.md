@@ -1,3 +1,14 @@
+# Week 10
+* I worked on entities and the attributes each entry will have.
+* I worked on activity diagrams.
+* I gave my suggestions about the ER diagram and the relationship between different entities.
+
+# Week 9
+* I gave proposals on the functionalities each one of the users will have in the web application.
+* I gave my suggestions about the design part of the application.
+* I was assigned to work with back end together with Levina and Andi.
+* I assigned Sara, Silvia and Xhesild to work with the front-end.
+
 # Week 8
 * I collected the work each one of the members had done with the prototype, I reviewed and made some changes after discussing with the group.
 * I wrote the functional requirements.
