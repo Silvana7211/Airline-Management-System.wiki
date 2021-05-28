@@ -1,3 +1,12 @@
+# Week 10
+1. We discussed about the attributes each entity will have in the database.
+2. We discussed about the relationships between entities.
+3. Levina is going to build the ER Diagram and generate the database with fake data.
+4. Silvana is going to work with activity diagrams.
+# Week 9
+1. We discussed about the changes made in the prototype and the design part of the application.
+2. We decided that Silvia, Sara and Xhesild will work with the front-end and Levina, Silvana and Andi will do the back-end.
+3. We decided the functionalities each user will have in the platform.
 # Week 8
 1. We discussed about re-organization of the functional requirements of the document and details to be implemented. All functional requirements discussed up until now belonged to the Flight Dispatch.
 2. Sara,Silvja and Xhesild discussed the extra Organizational & External Requirements.
