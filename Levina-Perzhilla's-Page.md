@@ -44,3 +44,15 @@
 ## **Week 8**
 * Worked with scenarios after reviewing the sketches my teammates had designed
 * At the same time I tried to retrieve the use cases after each scenario I created
+
+## **Week 9**
+* Reconsidered the database design
+* Worked on the Entity Relationship Schema 
+* Added some scenarios for the Flight Dispatcher
+* Made the Use cases out of the current created scenarios
+
+## **Week 10**
+* After creating the database I tired to fill it with some fake data
+* Created some scenarios for the stewardess
+* Worked on the use cases
+* The upcoming week we will started coding as well
