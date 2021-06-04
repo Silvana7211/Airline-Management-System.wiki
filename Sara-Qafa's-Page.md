@@ -31,4 +31,5 @@ Midterm Week
 * I gave proposals on the functionalities each one of the users will have in the web application.
 * I gave my suggestions about the design part of the application.
 # Week 10
-* We worked on the final User Interface designs for both web and mobile application. Same as last week, we were divided in two groups of three members, and worked accordingly to the remaining mentor pages and started on the student pages. We decided to go with the same theme as we chose for the prototype, with minor changes.
+* I worked on the final User Interface designs for both web and mobile application. Same as last week, we were divided in two groups of three members, and worked accordingly to the remaining mentor pages and started on the student pages. We decided to go with the same theme as we chose for the prototype, with minor changes.
+* I worked for the web codes about each functions.
