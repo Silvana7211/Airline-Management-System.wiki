@@ -26,3 +26,5 @@ Midterm Week
 # Week 8
 * I did all the functional requirements that I had to do with a deadline.
 * I am doing the Flight Dispatch part and the functions and I will update my work to the team leader.
+# Week 9
+* We started on front-end development, divided in two groups: Sara,Silvja and Xhesild started working on Web front-end, finishing all mentor webpages. Silvana,Levina,Andi started working in back-end. 
