@@ -40,9 +40,11 @@
 * I gave my opinion about the functionalities each one of the users will have in the web application.
 * I was assigned to work with front end together with Sara and Xhesild. 
 
-# Week 10
-* I was assigned to do state chart diagrams and also the activity diagrams. 
+# Week 10 
 * I presented my work about the web design. 
+* I worked for the web codes about each functions that was needed. 
+* We were divided again in two groups to work on the final User Interface designs for both mobile application and web page.
+
 
 
 
