@@ -32,6 +32,20 @@
 * I had to finish the Stweardesses home page. 
 * I have to do the desing of our website using proto.io .
 
+# Week 8
+* I finished all the tasks assigned to me , including here the design of the website. 
+* We discussed about the sketches , what we were going to do and I gave my opinion related to them. 
+
+# Week 9
+* I gave my opinion about the functionalities each one of the users will have in the web application.
+* I was assigned to work with front end together with Sara and Xhesild. 
+
+# Week 10
+* I was assigned to do state chart diagrams and also the activity diagrams. 
+* I presented my work about the web design. 
+
+
+
 
 
 
