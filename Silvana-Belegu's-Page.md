@@ -1,3 +1,8 @@
+# Week 11
+* I worked on models in Django.
+* I divided the work each member of the group is going to do with the diagrams.
+* I researched about other features we may include in the application.
+
 # Week 10
 * I worked on entities and the attributes each entry will have.
 * I worked on activity diagrams.
