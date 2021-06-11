@@ -1,3 +1,6 @@
+# Week 6
+Midterm week
+
 # Week 5
 1. I was invited by Silvana on github.
 2. We gave ideas about what the functionalities of the users of the platform would be.
