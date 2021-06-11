@@ -1,3 +1,15 @@
+# Week 9
+We decided to talk about our functionalities that each one of the users will have in the web application.
+I started on working back-end developing with Silvana and Levina.
+
+# Week 8
+We decided to talk and give our opinions about sketching.
+
+# Week 7
+We received useful information from group leader about the project
+We shared ideas about different further changes of the project
+We discussed about the prototype and design of the webpage
+
 # Week 6
 Midterm week
 
