@@ -45,6 +45,11 @@
 * I worked for the web codes about each functions that was needed. 
 * We were divided again in two groups to work on the final User Interface designs for both mobile application and web page.
 
+# Week 11
+* We discussed about the diagrams , and I have to do the state chart diagrams. 
+* I have done only two diagrams and I am still working to finish the other ones. 
+* I presented the coding part that I have worked.
+
 
 
 
