@@ -52,7 +52,18 @@
 * Made the Use cases out of the current created scenarios
 
 ## **Week 10**
-* After creating the database I tired to fill it with some fake data
-* Created some scenarios for the stewardess
+* Finished with ER diagram
+* Finished the scenarios of Flight Dispatcher
 * Worked on the use cases
 * The upcoming week we will started coding as well
+
+## **Week 11**
+* Finished scenarios for the stewardess and pilot
+* Worked on the data flow diagrams
+* Updated the database
+* Coding on the mobile app using django framework
+
+## **Week 12**
+* Finished scenarios for the gate agent, load controller, check in officer
+* Worked on the data flow diagrams
+* Finished with the database design and tried to fill it with fake data
