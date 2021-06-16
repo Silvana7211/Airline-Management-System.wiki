@@ -18,3 +18,6 @@
 * I accepted the invitation of Silvana in github in order to upload my wiki.
 * I started to make a prototype suggested be the team leader.
 * I gave ideas about what the platform of the user should be.
+
+## Week 6
+* Midterm Week
