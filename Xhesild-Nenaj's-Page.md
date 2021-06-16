@@ -1,3 +1,5 @@
+## Week 7
+
 ## Week 6
 * Midterm Week
 
