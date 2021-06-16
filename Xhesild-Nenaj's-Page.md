@@ -1,6 +1,24 @@
+## Week 12
+* I finished the Use Case Diagrams.
+* Worked on the font-end with Silvia and Sara.
+
+## Week 11
+* We discussed about the diagrams , and I have to do the Use Case Diagrams.
+* Levina helped me with some use case diagrams.
+* I shared my code with the group leader.
+
+## Week 10
+* I finished all my tasks that was required for the font-end development part.
+* I presented my work for the group and got some design ideas from them.
+* Silvana gave us suggestions about the ER diagram and the relationship between different entities.
+
+## Week 9
+* The group leader assigned me, Sara and Silvia to do the font-end developing for our project.
+* For the font-end development part, I started working in some profile page ideas according to the prototype. 
+
 ## Week 8
-* 
-* 
+* I finished the design of the profile page and the prototype.
+* I did all the requirements that I was assigned.
 
 ## Week 7
 * I worked on the structure of the profile page.
