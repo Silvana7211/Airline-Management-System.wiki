@@ -1,4 +1,11 @@
+## Week 8
+* 
+* 
+
 ## Week 7
+* I worked on the structure of the profile page.
+* I worked also for the profile page prototype.
+* I read all the documents and the necessary researchers in the group chat.
 
 ## Week 6
 * Midterm Week
