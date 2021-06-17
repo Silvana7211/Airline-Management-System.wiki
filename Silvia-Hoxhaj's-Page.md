@@ -50,6 +50,11 @@
 * I have done only two diagrams and I am still working to finish the other ones. 
 * I presented the coding part that I have worked.
 
+# Week 12
+* I finished all the diagrams and also my part of coding.
+* I was assigned to find some information, some datas in order to complete the database. 
+
+
 
 
 
