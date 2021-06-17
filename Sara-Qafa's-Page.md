@@ -33,3 +33,7 @@ Midterm Week
 # Week 10
 * I worked on the final User Interface designs for both web and mobile application. Same as last week, we were divided in two groups of three members, and worked accordingly to the remaining mentor pages and started on the student pages. We decided to go with the same theme as we chose for the prototype, with minor changes.
 * I worked for the web codes about each functions.
+# Week 11
+* I worked on some activity diagrams.
+* I divided the work with Silvja in the coding part in front end.
+* I researched about other features we may include in the application.
