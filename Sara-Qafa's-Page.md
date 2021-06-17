@@ -37,3 +37,7 @@ Midterm Week
 * I worked on some activity diagrams.
 * I divided the work with Silvja in the coding part in front end.
 * I researched about other features we may include in the application.
+# Week 12
+* We discussed about the diagrams , and I have to do the activity diagrams.
+* I have done four diagrams and I am still working to finish the other ones.
+* I presented the coding part that I have worked.
