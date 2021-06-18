@@ -61,10 +61,9 @@
 * Finished scenarios for the stewardess and pilot
 * Worked on the data flow diagrams
 * Updated the database
-* Did coding on the mobile app using django framework
 
 ## **Week 12**
 * Finished scenarios for the gate agent, load controller, check in officer
 * Worked on the data flow diagrams
 * Finished with the database design and tried to fill it with fake data
-* Did coding on the mobile app using django framework
+* Did coding for the front end
