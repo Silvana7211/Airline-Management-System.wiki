@@ -41,3 +41,7 @@ Midterm Week
 * We discussed about the diagrams , and I have to do the activity diagrams.
 * I have done four diagrams and I am still working to finish the other ones.
 * I presented the coding part that I have worked.
+# Week 13
+* I finished the code in front end successfully. 
+* I finished my last activity diagrams.
+* I gave my idea about the presentation of the project.
