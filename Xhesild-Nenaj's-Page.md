@@ -1,6 +1,7 @@
 ## Week 12
 * I finished the Use Case Diagrams.
-* Worked on the font-end with Silvia and Sara.
+* I finished the font-end with Silvia and Sara.
+
 
 ## Week 11
 * We discussed about the diagrams , and I have to do the Use Case Diagrams.
